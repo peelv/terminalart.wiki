@@ -16,7 +16,7 @@ little dude takes the spaceship from your pc to the remote location and exits af
 planet.sh
 ---------
 imagined remote location looking like a planet, can also be a cow, when using cowsay "landed" instead.
-
+![planet.sh](https://postimg.org/image/4vssb720f/#)
 todo
 - run with lolcat for a colorful experience
 - individual welcome message per remote location (kodi, nas, raspi, server) 
