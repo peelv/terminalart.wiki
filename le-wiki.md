@@ -1,10 +1,19 @@
 scon.sh 
 -------
-little ssh connection script, that helps me keep track of remote ips and different port settings when connecting.
+little and very simple ssh connection script, that helps me keep track of remote IPs and different port settings when connecting to a remote pc, nas, raspberry pi and so on.
 this is more an example of how I use the scripts below for ascii animations.
-- ips, hostnames and options need to be set first
+- IPs, hostnames and options need to be set first
 - options are currently restricted to single letter (much simpler for starter)
 
+**usage**
+./scon.sh -<option>
+
+**current options (have to be edited)**
+- d   stube
+- l   lappie
+- s   server
+- n   nas with default port 22 and username nas
+- v,w,t,x with further hosts and individual settings
 
 the files are used for creating animated ascii art.
 ----------------------------------------------------
