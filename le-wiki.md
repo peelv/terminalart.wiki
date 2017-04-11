@@ -13,6 +13,8 @@ intro.sh
 --------
 little dude takes the spaceship from your pc to the remote location and exits after landing..^^
 
+![intro.sh](https://s16.postimg.org/77w0fbd6t/landed.png)
+
 planet.sh
 ---------
 imagined remote location looking like a planet, can also be a cow, when using cowsay "landed" instead.
