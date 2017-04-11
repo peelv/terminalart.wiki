@@ -30,7 +30,9 @@ imagined remote location looking like a planet, can also be a cow, when using co
 
 ![planet.sh](https://s11.postimg.org/cbs1wzppv/planet.png)
 
+- run with lolcat for a colorful experience ;-)
+
+![planet lolcat](https://s4.postimg.org/iyoypsam5/planetlolcat.png)
 
 todo
-- run with lolcat for a colorful experience
 - individual welcome message per remote location (kodi, nas, raspi, server) 
