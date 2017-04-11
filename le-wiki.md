@@ -5,8 +5,9 @@ this is more an example of how I use the scripts below for ascii animations.
 - ips, hostnames and options need to be set first
 - options are currently restricted to single letter (much simpler for starter)
 
+
 the files are used for creating animated ascii art.
-===================================================
+----------------------------------------------------
 
 intro.sh
 --------
